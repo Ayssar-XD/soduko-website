@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayssar_Sudoku · Playable</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrap">
+
+    <main class="sudoku-card">
+      <h1>SUDOKU</h1>
+
+      <div class="level-bar">
+        <button class="level-btn easy"   data-level="easy">Easy</button>
+        <button class="level-btn medium" data-level="medium">Medium</button>
+        <button class="level-btn hard"   data-level="hard">Hard</button>
+        <button id="themeBtn" class="theme-btn" title="Toggle theme">🌙</button>
+      </div>
+
+      <div class="status-bar">
+        <span id="mistakesDisplay">Mistakes: 0 / 26</span>
+        <span id="messageDisplay"></span>
+      </div>
+
+      <div class="board-wrap">
+        <div class="sudoku-board" id="sudokuBoard" role="grid" aria-label="Sudoku board"></div>
+        <aside class="hint-panel">
+          <span id="hintDisplay"></span>
+        </aside>
+      </div>
+
+      <div class="numpad" id="numpad">
+        <button class="num-btn" data-num="1">1</button>
+        <button class="num-btn" data-num="2">2</button>
+        <button class="num-btn" data-num="3">3</button>
+        <button class="num-btn" data-num="4">4</button>
+        <button class="num-btn" data-num="5">5</button>
+        <button class="num-btn" data-num="6">6</button>
+        <button class="num-btn" data-num="7">7</button>
+        <button class="num-btn" data-num="8">8</button>
+        <button class="num-btn" data-num="9">9</button>
+        <button class="num-btn erase-btn" data-num="0">⌫</button>
+      </div>
+
+      <div class="controls">
+        <button id="newGameBtn" class="action-btn">New Game? :]</button>
+      </div>
+
+      <div class="stats-bar">
+        
+        <span>🔥 Streak: <strong id="streakDisplay">0</strong></span>
+      </div>
+
+      <footer class="legend">
+        <span><i class="legend-given"></i> Given</span>
+        <span><i class="legend-user"></i> Your entry</span>
+        <span><i class="legend-error"></i> Mistake</span>
+      </footer>
+    </main>
+
+    <!--  RULES & TIPS SIDEBAR -->
+    <aside class="rules-panel">
+      <h2>How to Play</h2>
+
+      <p class="rules-intro">
+        Sudoku is played on a 9×9 grid (81 squares) divided into nine 3×3 boxes,
+        where each row, column, and box must contain the digits 1 through 9
+        without repeating.
+      </p>
+
+      <section class="rules-section">
+        <h3>Core Rules</h3>
+        <ul>
+          <li><strong>No repeats:</strong> Place each number from 1 to 9 only once per horizontal row, vertical column, and 3×3 box.</li>
+          <li><strong>Clues stay fixed:</strong> You cannot change the starting numbers given at the beginning of the puzzle.</li>
+          <li><strong>Logic over guessing:</strong> A standard, well-formed Sudoku has one unique solution that can be reached purely through elimination and logic.</li>
+        </ul>
+      </section>
+
+      <section class="rules-section">
+        <h3>Beginner Tips</h3>
+        <ul>
+          <li><strong>Start with scanning and cross-hatching:</strong> Scan rows, columns, and boxes to see where an existing number blocks other squares, leaving only one spot for that digit.</li>
+          <li><strong>Target nearly full houses:</strong> Check rows, columns, or 3×3 boxes that already have seven or eight numbers filled in to spot missing digits quickly.</li>
+          <li><strong>Look for singles:</strong> Find naked singles (a square where only one number fits after checking its row, column, and box) and hidden singles (a number that can only go in one square inside a row, column, or box).</li>
+          <li><strong>Use light pencil marks:</strong> Jot down small candidate numbers in empty squares when stuck, or use Snyder notation to mark two possible spots for a number inside a single 3×3 box.</li>
+        </ul>
+      </section>
+    </aside>
+
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
