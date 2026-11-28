@@ -258,7 +258,7 @@
   }
 
   /* =========================================
-     🆕 HOT / COLD HINT
+     HOT / COLD HINT
      Only shown after 5 mistakes.
      distance = |user - correct|
        <=1  → on fire
@@ -284,7 +284,7 @@
 
     const diff = Math.abs(userNumber - correct);
     let label, cls;
-    if (diff <= 1)      { label = "🔥 ON FIRE";   cls = "on-fire"; }
+    if (diff <= 1)      { label = "🔥 ON FIRE";   cls = "on-fire you re so close";}
     else if (diff <= 3) { label = "🌡 WARM";      cls = "warm";    }
     else if (diff <= 5) { label = "❄ COLD";      cls = "cold";    }
     else                { label = "🧊 FREEZING";  cls = "freezing"; }
@@ -428,7 +428,7 @@
     if (num === 0) {
       boardState[row][col] = 0;
       errorCells.delete(`${row},${col}`);
-      clearHintPanel();               // 🆕 clear hint on erase
+      clearHintPanel();               //  clear hint on erase
       renderBoard();
       highlightCell(row, col);
       return;
@@ -492,13 +492,13 @@
     gameOver = false;
 
     messageEl.textContent = "";
-    clearHintPanel();                 // 🆕
+    clearHintPanel();                 // 
     updateStatus();
     renderBoard();
     clearHighlights();
-    updateStatsDisplay();             // 🆕
+    updateStatsDisplay();             // 
 
-    // 🆕 highlight active level button
+    //  highlight active level button
     document.querySelectorAll(".level-btn").forEach(btn => {
       btn.classList.toggle("active", btn.dataset.level === level);
     });
@@ -571,6 +571,6 @@
   /* -----------------------------------------
      10. BOOT
      ----------------------------------------- */
-  applySavedTheme();                  // 🆕 apply saved theme first
-  startNewGame("medium");             // 🔧 start on medium by default
+  applySavedTheme();                  //  apply saved theme first
+  startNewGame("medium");             //  start on medium by default
 })();
