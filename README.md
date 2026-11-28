@@ -1,5 +1,7 @@
 # Sudoku Web Game
 
+**🔴 [Click here to play the live game!](https://ayssar-xd.github.io/soduko-webside/)**
+
 A fully playable, frontend-only Sudoku game built from scratch using HTML, CSS, and JavaScript. 
 
 ## 🎮 Features
@@ -18,5 +20,13 @@ This project is **100% frontend**. There is no backend, no database, and no exte
 - **HTML5:** Structure
 - **CSS3:** Styling, Grid layout, Dark mode, Animations
 - **Vanilla JavaScript (ES6):** Game logic, puzzle generation, state management
+
+## 🚀 How to Play
+You can play the game directly in your browser using the live link above. 
+
+If you want to run it locally on your own machine:
+1. Download or clone this repository.
+2. Double-click `index.html` to open it in any modern web browser.
+3. Start playing!
 
 
