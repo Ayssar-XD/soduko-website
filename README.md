@@ -19,8 +19,4 @@ This project is **100% frontend**. There is no backend, no database, and no exte
 - **CSS3:** Styling, Grid layout, Dark mode, Animations
 - **Vanilla JavaScript (ES6):** Game logic, puzzle generation, state management
 
-## 🚀 How to Play
-No installation or server is required. 
-1. Download or clone this repository.
-2. Double-click `index.html` to open it in any modern web browser.
-3. Start playing!
+
