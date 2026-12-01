@@ -1,6 +1,6 @@
 # Sudoku Web Game
 
-**🔴 [Click here to play the live game!](https://ayssar-xd.github.io/soduko-webside/)**
+**🔴 [Click here to play the live game!]( https://ayssar-xd.github.io/soduko-website/)**
 
 A fully playable, frontend-only Sudoku game built from scratch using HTML, CSS, and JavaScript. 
 
