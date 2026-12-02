@@ -349,7 +349,7 @@ function stopIdleTimer() {
 
     const isWin = type === "win";
 
-    overlay.innerHTML = ` /* win or lose tpoppi ken ki tirba7 wala ta5sir minch dima mawjoouda fil html*/
+    overlay.innerHTML = ` 
       <div class="overlay-card">
         <span class="overlay-icon">${isWin ? "🎉" : "💥"}</span>
         <div class="overlay-title">${isWin ? "You Win!" : "Game Over"}</div>
